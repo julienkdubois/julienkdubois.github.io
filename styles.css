@@ -1,9 +1,10 @@
 /* === Base layout === */
 body {
-    font-family: Arial, sans-serif;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    color: #2b2f33;
+    background-color: #fff;
 }
 
 .main-layout {
@@ -93,21 +94,17 @@ body {
 /* === Main container === */
 .container {
     flex: 1;
-    padding: 20px 40px;
-    background-color: #f4f4f4;
+    padding: 48px 56px;
+    background-color: #fff;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 40px;
     box-sizing: border-box;
 }
 
 /* === Content box === */
 .content-box {
-    background-color: #fff;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    max-width: 800px;
+    max-width: 760px;
     width: 100%;
     margin: 0 auto;
     text-align: left;
@@ -116,14 +113,17 @@ body {
 .content-box h2 {
     color: rgb(16, 38, 59);
     margin-top: 0;
-    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e2e6ea;
 }
 
 .content-box p,
 .content-box ul {
     margin: 15px 0;
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.65;
     text-align: left;
 }
 
@@ -167,44 +167,88 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 18px;
-    color: rgb(16, 38, 59);
-    text-align: center;
-    background-color: transparent;
-    padding: 10px;
-    margin-top: 60px; /* Augmentez cette valeur pour déplacer le lien plus bas */
+    gap: 12px;
+    font-size: 13px;
+    color: #8a929a;
+    margin-top: auto;
+    padding-top: 40px;
 }
 
 .arrow-link {
     text-decoration: none;
-    font-size: 24px;
-    margin: 0 15px;
-    color: rgb(16, 38, 59);
-    transition: color 0.3s ease;
+    font-size: 16px;
+    color: #8a929a;
+    transition: color 0.2s ease;
 }
 
 .arrow-link:hover {
     color: rgb(0, 123, 255);
 }
 
-/* === Abstract toggle === */
-.abstract {
-    display: none;
-    margin-top: 10px;
+/* === Papers === */
+.content-box h3 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #8a929a;
+    margin: 24px 0 8px;
 }
 
-.show-abstract {
-    color: #28a745;
+.paper {
+    margin: 0 0 28px;
+}
+
+.content-box .paper-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.4;
+    color: rgb(16, 38, 59);
+    margin: 0;
+}
+
+.content-box .paper-meta {
+    font-size: 14px;
+    color: #6b737b;
+    margin: 4px 0 0;
+}
+
+.abstract summary {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: rgb(16, 38, 59);
     cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.abstract summary::-webkit-details-marker {
+    display: none;
+}
+
+.abstract summary::after {
+    content: "\25BE";
+    display: inline-block;
+    margin-left: 6px;
+    transition: transform 0.2s ease;
+}
+
+.abstract[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.abstract summary:hover {
     text-decoration: underline;
 }
 
-.show-abstract:hover {
-    color: #218838;
-}
-
-.poster-text {
-    margin-top: 10px;
+.content-box .abstract p {
+    font-size: 15px;
+    color: #4a5158;
+    border-left: 2px solid #d5dbe0;
+    padding-left: 14px;
+    margin: 10px 0 0;
 }
 
 /* === Responsive === */
@@ -220,7 +264,7 @@ body {
     }
 
     .container {
-        padding: 15px;
+        padding: 24px 20px;
     }
 
     .content-box {
@@ -228,11 +272,4 @@ body {
         box-sizing: border-box;
     }
 
-    .visit-office {
-        flex-direction: column;
-    }
-
-    .arrow-link {
-        margin: 10px 0;
-    }
 }

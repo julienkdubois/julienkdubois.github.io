@@ -5,55 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Research</title>
     <link rel="stylesheet" href="styles.css" />
-    <style>
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-
-        .abstract {
-            display: none;
-            margin-top: 10px;
-        }
-
-        .show-abstract {
-            color: #28a745;
-            cursor: pointer;
-            text-decoration: underline;
-        }
-
-        .show-abstract:hover {
-            color: #218838;
-        }
-
-        .poster-text {
-            margin-top: 10px;
-        }
-
-        .container {
-            display: block; /* Important for stacking */
-        }
-
-        .content-box {
-            margin-bottom: 40px;
-        }
-
-        .visit-office {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 20px 0;
-            font-size: 18px;
-        }
-        .arrow-link {
-            margin: 0 10px;
-            text-decoration: none;
-            color: #007BFF;
-        }
-        .visit-office span {
-            margin: 0 10px;
-        }
-    </style>
 </head>
 <body>
     <div class="main-layout">
@@ -64,8 +15,8 @@
             <h1>Julien Dubois</h1>
             <nav class="sidebar-nav">
                 <a href="https://julienkdubois.github.io/">Home</a>
-                <a href="teaching.html">Teaching</a>
                 <a href="research.html">Research</a>
+                <a href="teaching.html">Teaching</a>
                 <a href="https://julienkdubois.github.io/resume/resume.pdf" target="_blank">CV</a>
             </nav>
 
@@ -90,23 +41,18 @@
             <!-- Section 1 -->
             <div class="content-box">
                 <h2>Work in Progress</h2>
-                <ul>
-                    <li>
-                        <b>Phasing Out Fossil Fuels: A Theory to Disentangle Transition Forces</b>
-                        <div class="poster-text">
-                            Preliminary draft available upon request.<br />
-                            Upcoming Presentation :
-                            <a href="https://faere.fr/en/faere-conference-2026/" target="_blank"> FAERE Annual Conference, 10-11th September 2026</a>
-                        </div>
-
-                        <p class="show-abstract" onclick="toggleAbstract()">Show Abstract</p>
-                        <div class="abstract">
-                            <p>
-                                Can growth and emissions be decoupled, and if so, through which mechanism? This paper develops a framework in which three forces drive the energy transition: (i)&nbsp;capital installation, where investment in cleaner vintages reduces emission intensity; (ii)&nbsp;Directed Disembodied Technical Change (DDTC), where R&amp;D shifts the production frontier; and (iii)&nbsp;post-installation adjustment, where already-installed capital adapts its emission intensity over time. The third force is typically omitted from the literature, which treats capital as either fully rigid or fully flexible after installation. I capture it through a parameter $\theta\in[0,1]$ measuring the intensity of post-installation adjustment frictions. Studying the decentralized economy, I show that the transition is shaped by three market failures. Each requires its own instrument: a monopoly markup on R&amp;D intermediates, an intertemporal knowledge spillover, and a novel <em>Scrapping Delay Effect</em> (SDE), by which directed innovation endogenously delays the scrapping of emission-intensive vintages. A scrapping subsidy $\sigma_t$ is necessary to correct the SDE; no direction subsidy can replace it, and it vanishes in the putty-putty limit. Quantitatively, Bayesian estimation on U.S.&nbsp;data (1949&ndash;2024) shows that the assumed value of $\theta$ alone drives the estimated elasticity of substitution from near zero to near unity, illustrating how the modelling assumption determines which mechanism appears as the primary driver of the transition.
-                            </p>
-                        </div>
-                    </li>
-                </ul>
+                <div class="paper">
+                    <p class="paper-title">Stuck with Our Machines? Vintage Capital, Directed Technical Change and the Transition to Net Zero Emissions</p>
+                    <p class="paper-meta">Draft available upon request</p>
+                    <details class="abstract">
+                        <summary>Abstract</summary>
+                        <p>Limiting global warming to +2&nbsp;&deg;C requires bringing emissions to net zero, ideally without a collapse in output. What is the least costly path to net zero, and how should policy evolve along it? I build a growth model in which output is produced with capital, labor and emissions, the latter falling in three ways: new production lines are built to emit less, existing lines can only partly change their mix of inputs to emit less, and research makes every line produce more per unit of emissions. These forces rely on each other: cleaner lines are worth installing only if technology improves, and new technologies cut emissions fully only once lines are replaced or adjusted. I estimate the model on US data from 1950 to 2023. Installed capital is neither fully rigid nor fully flexible: after a change in prices or technologies, an installed line goes about 60% of the way to the emissions per unit of capital that would be optimal at the new prices. As a result, the transition to net zero induced by a Hotelling carbon tax costs 37% more in welfare than in a standard model where installed capital adjusts fully. The optimal policy combines a carbon tax with a subsidy to emission-saving research. The carbon tax is higher from the start, by 78%, and the research subsidy is frontloaded: it starts at more than twice its level in the standard model. Applying the carbon tax of the standard model would lead to emissions 29% above the carbon budget.</p>
+                    </details>
+                </div>
+                <div class="paper">
+                    <p class="paper-title">Carbon Taxes, Inflation and the CBAM in a Two-Country Model</p>
+                    <p class="paper-meta">With <a href="https://rickvanderploeg.wordpress.com/" target="_blank">Rick van der Ploeg</a>, <a href="https://www.wu.ac.at/en/pepp/staff/rezai-armon" target="_blank">Armon Rezai</a> and <a href="https://vermandel.org/" target="_blank">Gauthier Vermandel</a>. Title to be confirmed.</p>
+                </div>
             </div>
 
             <!-- Section 2 -->
@@ -127,19 +73,5 @@
             </div>
         </div>
     </div>
-    <script>
-        function toggleAbstract() {
-            const abstract = document.querySelector('.abstract');
-            const showAbstractLink = document.querySelector('.show-abstract');
-
-            if (abstract.style.display === "none" || abstract.style.display === "") {
-                abstract.style.display = "block";
-                showAbstractLink.textContent = "Hide Abstract";
-            } else {
-                abstract.style.display = "none";
-                showAbstractLink.textContent = "Show Abstract";
-            }
-        }
-    </script>
 </body>
 </html>
