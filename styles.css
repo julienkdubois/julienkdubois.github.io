@@ -251,7 +251,72 @@ body {
     margin: 10px 0 0;
 }
 
+/* === Home === */
+.content-box.home {
+    margin-top: 4vh;
+}
+
+.content-box.home p,
+.content-box.home ul {
+    font-size: 17px;
+}
+
 /* === Responsive === */
+@media (min-width: 1400px) {
+    .sidebar { width: 290px; }
+    .profile-photo-container { width: 170px; height: 170px; }
+    .sidebar h1 { font-size: 23px; }
+    .sidebar-nav a { font-size: 18px; }
+    .location { font-size: 15px; }
+    .container { padding: 64px 72px; }
+    .content-box { max-width: 860px; }
+    .content-box h2 { font-size: 23px; }
+    .content-box p, .content-box ul { font-size: 18px; }
+    .content-box .paper-title { font-size: 20px; }
+    .content-box .paper-meta, .abstract summary { font-size: 16px; }
+    .content-box .abstract p { font-size: 17px; }
+    .visit-office { font-size: 14px; }
+    .content-box.home { max-width: 900px; }
+    .content-box.home h2 { font-size: 26px; }
+    .content-box.home p, .content-box.home ul { font-size: 20px; }
+}
+
+@media (min-width: 1800px) {
+    .sidebar { width: 320px; }
+    .profile-photo-container { width: 190px; height: 190px; }
+    .sidebar h1 { font-size: 25px; }
+    .sidebar-nav a { font-size: 19px; }
+    .location { font-size: 16px; }
+    .content-box { max-width: 960px; }
+    .content-box h2 { font-size: 26px; }
+    .content-box p, .content-box ul { font-size: 20px; }
+    .content-box .paper-title { font-size: 23px; }
+    .content-box .paper-meta, .abstract summary { font-size: 17px; }
+    .content-box .abstract p { font-size: 19px; }
+    .content-box.home { max-width: 1000px; }
+    .content-box.home h2 { font-size: 29px; }
+    .content-box.home p, .content-box.home ul { font-size: 22px; }
+}
+
+@media (min-width: 2200px) {
+    .sidebar { width: 360px; }
+    .profile-photo-container { width: 220px; height: 220px; }
+    .sidebar h1 { font-size: 28px; }
+    .sidebar-nav a { font-size: 21px; }
+    .location { font-size: 17px; }
+    .container { padding: 80px 96px; }
+    .content-box { max-width: 1080px; }
+    .content-box h2 { font-size: 29px; }
+    .content-box p, .content-box ul { font-size: 22px; }
+    .content-box .paper-title { font-size: 26px; }
+    .content-box .paper-meta, .abstract summary { font-size: 19px; }
+    .content-box .abstract p { font-size: 21px; }
+    .visit-office { font-size: 16px; }
+    .content-box.home { max-width: 1150px; }
+    .content-box.home h2 { font-size: 32px; }
+    .content-box.home p, .content-box.home ul { font-size: 25px; }
+}
+
 @media (max-width: 768px) {
     .main-layout {
         flex-direction: column;
