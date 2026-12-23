@@ -149,11 +149,14 @@ body {
 
 .content-box a {
     color: rgb(16, 38, 59);
-    text-decoration: none;
+    text-decoration: underline;
+    text-decoration-color: #9fb0c0;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
 }
 
 .content-box a:hover {
-    text-decoration: underline;
+    text-decoration-color: rgb(16, 38, 59);
 }
 
 .content-box strong,
