@@ -150,7 +150,6 @@ body {
 .content-box a {
     color: rgb(16, 38, 59);
     text-decoration: none;
-    font-weight: bold;
 }
 
 .content-box a:hover {
